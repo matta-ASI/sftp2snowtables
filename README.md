@@ -1,13 +1,10 @@
-# sftp2snowtables
-The solution creates the procedure to transfer text files with double pipe delimiter to tables in an automated manner without the need for an intermediate storage component all with native snowflake services 
-
 # Snowflake Native SFTP Data Ingestion Guide
 ## Automated Daily Processing of 50+ Double-Pipe Delimited Files
 
 **Version:** 1.0  
 **Last Updated:** October 2025  
 **Author:** Data Engineering Documentation
-
+The solution creates the procedure to transfer text files with double pipe delimiter to tables in an automated manner without the need for an intermediate storage component all with native snowflake services 
 ---
 
 ## Table of Contents
